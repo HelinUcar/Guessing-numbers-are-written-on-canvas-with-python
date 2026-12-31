@@ -4,11 +4,13 @@ Tahtaya fareyle ya da parmağınla bir rakam yazarsın, küçük bir yapay sinir
 
 *Draw a digit on the chalkboard and a small neural network guesses it as you write. Trained in Python with NumPy, runs entirely in the browser. The page itself is available in Turkish and English.*
 
+**[Hemen dene / Try it live](https://helinucar.github.io/Guessing-numbers-are-written-on-canvas-with-python/)**
+
 ![Tahtaya yazılmış 3, yanında tahmin ve 0-9 olasılık çubukları](gorsel/masaustu.jpg)
 
 ## Çalıştır
 
-Depoyu indir ve `index.html` dosyasına çift tıkla. Kurulum gerekmez.
+[Canlı sayfayı](https://helinucar.github.io/Guessing-numbers-are-written-on-canvas-with-python/) aç ya da depoyu indirip `index.html` dosyasına çift tıkla. Kurulum gerekmez.
 
 ## Neler var
 

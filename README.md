@@ -70,6 +70,5 @@ node egitim/sayfa_sina.js     # aynı testi sayfanın JavaScript koduyla yapar
 
 ## Kaynaklar
 
-- Ödevin fikri ve ilk kodu [ardaakdere/HandwrittenDigitRecognizer](https://github.com/ardaakdere/HandwrittenDigitRecognizer) projesinden geliyordu; o kod bu depoda yok.
 - Veri: MNIST (Yann LeCun, Corinna Cortes, Christopher Burges)
 - Yazı tipi: Playpen Sans, [SIL Open Font License](font/OFL.txt)

@@ -1,0 +1,5 @@
+# MNIST verisi egitim/veri.py ile iner
+/veri/
+.venv/
+__pycache__/
+/.claude/

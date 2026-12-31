@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kara Tahta: çizdiğin rakamı tahmin eder</title>
+  <meta name="description" content="Tahtaya bir rakam yaz, küçük bir yapay sinir ağı ne yazdığını tahmin etsin. Her şey tarayıcında çalışır.">
+  <meta name="theme-color" content="#24473B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23A8743F'/%3E%3Crect x='3' y='3' width='26' height='26' fill='%2324473B'/%3E%3Cpath d='M10 9h12c-4 4-6 9-7 14' fill='none' stroke='%23F5D66B' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <main class="tahta">
+    <header>
+      <h1 data-m="baslik">Bir rakam yaz, ne olduğunu bileyim</h1>
+      <div class="dil" role="group" aria-label="Dil / Language">
+        <button type="button" data-dil="tr" lang="tr" aria-label="Türkçe">TR</button>
+        <button type="button" data-dil="en" lang="en" aria-label="English">EN</button>
+      </div>
+    </header>
+
+    <section class="cizim">
+      <canvas id="tuval"></canvas>
+      <p id="ipucu" data-m="ipucu">Fareyle ya da parmağınla buraya yaz</p>
+    </section>
+
+    <section class="cevap">
+      <div class="sonuc">
+        <canvas id="rakam" aria-hidden="true"></canvas>
+        <p id="soz"></p>
+      </div>
+
+      <ol id="cubuklar" aria-hidden="true"></ol>
+      <p id="duyuru" class="gizli" aria-live="polite"></p>
+
+      <div class="alt">
+        <figure>
+          <canvas id="goz" width="28" height="28" role="img"></canvas>
+          <figcaption data-m="goz">Modelin gördüğü, 28 × 28 kare</figcaption>
+        </figure>
+
+        <div class="karne">
+          <div id="soru">
+            <button type="button" id="dogru" data-m="dogru">Doğru bildin</button>
+            <button type="button" id="yanlis" data-m="yanlis" aria-expanded="false" aria-controls="secim">Yanlış bildin</button>
+          </div>
+          <div id="secim" hidden>
+            <p data-m="hangisi">Hangi rakamdı?</p>
+            <div id="tuslar"></div>
+          </div>
+          <div id="cetele" aria-hidden="true"></div>
+          <p id="skor" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="raf">
+    <button type="button" id="sil"><span class="silgi" aria-hidden="true"></span><span data-m="sil">Tahtayı sil</span></button>
+    <button type="button" id="geri"><span class="tebesir" aria-hidden="true"></span><span data-m="geri">Geri al</span></button>
+  </footer>
+
+  <script src="model/model.js"></script>
+  <script src="tahmin.js"></script>
+  <script src="uygulama.js"></script>
+</body>
+</html>

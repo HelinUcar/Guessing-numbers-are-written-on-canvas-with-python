@@ -46,7 +46,7 @@ Asıl fark rakam tahtanın her yerine, her boyda yazılınca çıkıyor. 2.000 t
 
 ![Yeni modelin karışıklık matrisi](rapor/yeni-model.png)
 
-Rakam rakam sonuçlar: [yeni model](rapor/yeni-model.txt), [ödevdeki SVM](rapor/odev-svm.txt). Ödevin kendi raporu: [2022 raporu](rapor/2022/README.md).
+Eski ve yeni bütün raporlar yan yana: [raporlar](rapor/README.md).
 
 ## Modeli kendin eğit
 
